@@ -1,0 +1,19 @@
+{
+  "versie": 1,
+  "bijgewerkt": "2026-12-24",
+  "uitleg": "Tarieven voor P1 Live, incl. 6% btw, in c€/kWh (vast in €/jaar, cap in €/kW/jaar). Bevat geen persoonlijke gegevens.",
+  "kaart": [
+    {"van": "2026-01-01", "naam": "januari 2026", "dag": 26.41, "nacht": 23.03, "inj": 4.14, "vast": 90},
+    {"van": "2026-12-01", "naam": "december 2026", "dag": 25.27, "nacht": 21.66, "inj": 4.14, "vast": 90}
+  ],
+  "cap": [
+    {"van": "2026-01-01", "v": 57.45},
+    {"van": "2027-01-01", "v": 61.01}
+  ],
+  "net": 10.8,
+  "contracten": [
+    {"naam": "Elegant Zeker & Vast", "dag": 20.14, "nacht": 20.14, "inj": 5.88, "vast": 120},
+    {"naam": "Energie.be Vast", "dag": 20.83, "nacht": 20.83, "inj": 4.41, "vast": 35},
+    {"naam": "EnergyVision vast 5 jaar", "dag": 16.90, "nacht": 16.90, "inj": 3.71, "vast": 75}
+  ]
+}
